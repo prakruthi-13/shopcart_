@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Detail</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="reset.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Back to Shop</a>
+  </nav>
+  <main class="product-detail">
+    <div class="product-image">
+      <img src="images/item-images/img1.jpg" alt="Men's Tech Shell Full-Zip" id="main-img">
+    </div>
+    <section class="product-info">
+      <h2>Men's Tech Shell Full-Zip</h2>
+      <p class="price">$50.20</p>
+      <div class="description-box">
+        <h4>Description</h4>
+        <p>A versatile full-zip that you can wear all day long and even to the gym. Stylish, comfortable, and built for performance.</p>
+      </div>
+      <label for="size">Size</label>
+      <select id="size">
+        <option>S</option>
+        <option selected>M</option>
+        <option>L</option>
+      </select>
+      <label for="qty">Quantity</label>
+      <select id="qty">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+      <button class="cart-btn">ADD TO CART</button>
+    </section>
+  </main>
+  <script>
+    function changeImage(src) {
+      document.getElementById('main-img').src = src;
+      document.querySelectorAll('.thumb').forEach(t => t.classList.remove('selected'));
+      Array.from(document.querySelectorAll('.thumb')).find(t => t.src.includes(src)).classList.add('selected');
+    }
+  </script>

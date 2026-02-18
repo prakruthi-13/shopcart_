@@ -1,0 +1,209 @@
+/* Unique Checkout Styling */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Inter', sans-serif;
+    /* Assuming Inter or similar modern font serves well */
+    color: #334155;
+}
+
+.checkout-wrapper {
+    display: flex;
+    max-width: 1200px;
+    margin: 60px auto;
+    background: #ffffff;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+    border-radius: 24px;
+    overflow: hidden;
+    min-height: 700px;
+}
+
+/* Left Side - Form */
+.checkout-left {
+    flex: 1.5;
+    width: auto;
+    /* Override style.css fixed width */
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.checkout-left h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #1e293b;
+    letter-spacing: -0.5px;
+}
+
+.checkout-left .subtitle {
+    color: #64748b;
+    margin-bottom: 40px;
+    font-size: 1rem;
+}
+
+#checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background-color: #f8fafc;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.row {
+    display: flex;
+    gap: 24px;
+    justify-content: flex-start;
+    /* Override style.css center */
+    margin: 0;
+    /* Override style.css 40px 0 */
+}
+
+.row .input-group {
+    flex: 1;
+}
+
+.checkout-btn {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.back-link {
+    margin-top: auto;
+    padding-top: 30px;
+    color: #64748b;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.back-link:hover {
+    color: #1e293b;
+}
+
+/* Right Side - Summary */
+.checkout-right {
+    flex: 1;
+    width: auto;
+    /* Override style.css fixed width */
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+    padding: 60px;
+    border-left: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.checkout-right h3 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: #334155;
+    font-weight: 700;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    color: #475569;
+    font-size: 1.05rem;
+}
+
+.checkout-right hr {
+    border: none;
+    height: 1px;
+    background: #cbd5e1;
+    margin: 30px 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #1e293b;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 960px) {
+    .checkout-wrapper {
+        flex-direction: column;
+        margin: 20px;
+        padding: 0;
+        /* Override style.css */
+        align-items: stretch;
+        /* Override style.css */
+        border-radius: 16px;
+    }
+
+    .checkout-left,
+    .checkout-right {
+        padding: 40px 30px;
+        flex: auto;
+        width: 100%;
+        max-width: none;
+        /* Override style.css */
+    }
+
+
+    .checkout-right {
+        border-left: none;
+        border-bottom: 1px solid #e2e8f0;
+        /* If we put summary on top, border-bottom */
+    }
+}
+
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .checkout-left,
+    .checkout-right {
+        padding: 30px 20px;
+    }
+
+    .checkout-left h2 {
+        font-size: 1.75rem;
+    }
+}

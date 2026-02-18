@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+
+<body>
+
+    <div class="checkout-wrapper">
+
+        <div class="checkout-left">
+            <h2>Checkout</h2>
+            <p class="subtitle">Complete your order securely</p>
+
+            <form id="checkout-form">
+
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Address</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>City</label>
+                        <input type="text" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>ZIP Code</label>
+                        <input type="text" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Card Number</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>Expiry</label>
+                        <input type="text" placeholder="MM/YY" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>CVV</label>
+                        <input type="text" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="checkout-btn">
+                    Place Order
+                </button>
+
+            </form>
+
+            <a href="cart.html" class="back-link">← Back to Cart</a>
+        </div>
+
+        <div class="checkout-right">
+            <h3>Order Summary</h3>
+
+            <div class="summary-item">
+                <span>Men's Tech Shell</span>
+                <span>$50.20</span>
+            </div>
+
+            <div class="summary-item">
+                <span>Shipping</span>
+                <span>$5.00</span>
+            </div>
+
+            <hr>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <span>$55.20</span>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="checkout.js"></script>
+</body>
+
+</html>
